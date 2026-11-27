@@ -4,7 +4,7 @@ This is my personal portfolio website built to present my skills, experience, an
 
 The project is designed not only as a showcase of completed work, but also as an evolving product that continues to grow as I learn and improve as a developer. It reflects my approach to building clean, scalable, and user-focused interfaces.
 
-Live Demo: https://portfolio-chi-six-34.vercel.app/
+Live Demo: https://www.kyrylokakulia.com/
 
 ---
 
